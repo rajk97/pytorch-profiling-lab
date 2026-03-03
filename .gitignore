@@ -1,0 +1,6 @@
+resnet50_trace.json
+trace_*.json
+benchmark_results.json
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
